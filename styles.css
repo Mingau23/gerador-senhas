@@ -1,0 +1,168 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100dvh;
+  background-color: #161616;
+  color: #f0f0f0;
+  font-family: "Aeonik Regular";
+}
+
+.gerador {
+  display: grid;
+  gap: 20px;
+}
+
+.senhas {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.senhas #display {
+  width: 250px;
+  height: 50px;
+  padding: 12px 16px;
+  background-color: #161616;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  color: #f0f0f0;
+  transition: border-color 0.3s, box-shadow 0.4s;
+}
+
+#display:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+.senhas #tamanhoSenha {
+  width: 60px;
+  text-align: center;
+  height: 50px;
+  background-color: #161616;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  color: #f0f0f0;
+  transition: border-color 0.3s, box-shadow 0.4s;
+}
+
+#tamanhoSenha:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+#btnGerarSenha {
+  width: 40px;
+  height: 40px;
+  background-color: #2563eb;
+  border-radius: 9px;
+  border: none;
+  transition: background-color 0.3s;
+}
+
+#btnGerarSenha:hover {
+  cursor: pointer;
+  background-color: #1944b9ff;
+}
+
+#btnGerarSenha:active {
+  cursor: pointer;
+  background-color: rgb(20, 52, 140);
+}
+
+#btnGerarSenha svg {
+  color: white;
+  width: 20px;
+  height: 30px;
+}
+
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+}
+
+.inputsCheckbox {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  font-size: 14px;
+  color: #f0f0f0;
+  cursor: pointer;
+}
+
+.tgl {
+  display: none;
+}
+
+.tgl-btn {
+  width: 42px;
+  height: 22px;
+  background: #2a2a2a;
+  border-radius: 999px;
+  position: relative;
+  transition: background 0.3s;
+  border: 1px solid #3a3a3a;
+}
+
+.tgl-btn::after {
+  content: "";
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  top: 1px;
+  left: 2px;
+  background: #e5e7eb;
+  border-radius: 50%;
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.tgl:checked + .tgl-btn {
+  background: #2563eb;
+  border-color: #2563eb;
+}
+
+.tgl:checked + .tgl-btn::after {
+  transform: translateX(20px);
+}
+
+.inputsCheckbox {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.checkbox-wrapper-7 {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  color: #f0f0f0;
+  font-size: 14px;
+}
+
+.checkbox-wrapper-7 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #f0f0f0;
+}
+
+.checkbox-wrapper-7 .label-text {
+  user-select: none;
+}

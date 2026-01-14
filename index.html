@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://db.onlinewebfonts.com/c/8f2a9d487bbbc60974cd132fc3a63862?family=Aeonik+Regular"
+      rel="stylesheet"
+    />
+    <link
+      href="/your-path-to-uicons/css/uicons-[your-style].css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Gerador de Senhas</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="gerador">
+        <h1>GERADOR DE SENHAS</h1>
+        <div class="senhas">
+          <input id="display" type="text" />
+          <input type="number" id="tamanhoSenha" />
+          <button id="btnGerarSenha">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="12"
+              height="12"
+              focusable="false"
+              viewBox="0 0 12 12"
+            >
+              <path
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M1 7l3 3 7-7"
+              />
+            </svg>
+          </button>
+        </div>
+        <div class="conditionGenerator">
+          <div class="inputsCheckbox">
+            <div class="checkbox-wrapper-7">
+              <input class="tgl tgl-ios" id="letraM" type="checkbox" />
+              <label class="tgl-btn" for="letraM"></label>
+              <span>Letra Maiúscula</span>
+            </div>
+
+            <div class="checkbox-wrapper-7">
+              <input class="tgl tgl-ios" id="letram" type="checkbox" />
+              <label class="tgl-btn" for="letram"></label>
+              <span>Letra Minúscula</span>
+            </div>
+
+            <div class="checkbox-wrapper-7">
+              <input class="tgl tgl-ios" id="numbers" type="checkbox" />
+              <label class="tgl-btn" for="numbers"></label>
+              <span>Números</span>
+            </div>
+
+            <div class="checkbox-wrapper-7">
+              <input class="tgl tgl-ios" id="otherChars" type="checkbox" />
+              <label class="tgl-btn" for="otherChars"></label>
+              <span>Caractéres Especiais</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
